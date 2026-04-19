@@ -26,11 +26,11 @@ class UserDatabaseSeeder extends Seeder
         $user = User::create([
             'name' => 'Administrador',
             'last_name' => 'del Sistema',
-            'email' => 'admin@promoscp.com',
+            'email' => 'admin@ryshop.com',
             'email_verified_at' => now(),
             'password' => 'Admin1234',
             'remember_token' => Str::random(10),
-            'phone' => 5524142141,
+            'phone' => 12345678,
             'status' => 'Activo'
         ]);
         $user->assignRole('Super Administrador');
